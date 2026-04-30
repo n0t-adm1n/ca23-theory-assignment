@@ -34,7 +34,12 @@ The model utilizes all 11 features from the dataset :
 The model's performance on the test set is evaluated using :
 * **MSE** (Mean Squared Error) 
 * **RMSE** (Root Mean Squared Error) 
-* **MAE** (Mean Absolute Error) 
+* **MAE** (Mean Absolute Error)
+
+### Challenges & Real-World Limitations: The COVID-19 Impact
+It is important to note that the timeframe of this dataset (January 2000 to April 2021) includes the onset of the COVID-19 pandemic in early 2020. This period introduced unprecedented turbulence, extreme volatility, and macroeconomic shifts into the Indian stock market. 
+
+Because time-series forecasting models rely heavily on identifying and extrapolating historical patterns, sudden anomalous events—often referred to as "black swan" events—disrupt these patterns entirely. Consequently, generating accurate predictions during the late-2020 to 2021 window is exceptionally difficult, as the market behavior was driven by unpredictable external global factors rather than standard market technicals.
 
 ## Project Setup & Installation
 
